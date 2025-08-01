@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | MAUGÉE Killian - Développeur Web</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>MAUGÉE Killian</h1>
+      <nav>
+        <ul>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#skills">Compétences</a></li>
+          <li><a href="#projects">Projets</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero">
+      <div class="container">
+        <h2>Bonjour, je suis <span class="highlight">Développeur Web</span></h2>
+        <p>Je crée des sites modernes, rapides et responsives.</p>
+        <button onclick="scrollToContact()">Me contacter</button>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-container">
+        <img src="images/20230701_084333 (1).jpg" alt="Photo de MAUGÉE Killian">
+        <div>
+          <h2>À propos de moi</h2>
+          <p>Je suis passionné par le développement web, avec une solide expérience en HTML, CSS, JavaScript et frameworks modernes.
+          Je me réoriente également vers le no-code, low-code et l'intelligence artificielle pour explorer de nouvelles possibilités.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2>Compétences</h2>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3>Front-end</h3>
+            <ul>
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>jQuery</li><li>JSON</li><li>React</li><li>Bootstrap</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3>Back-end</h3>
+            <ul>
+              <li>PHP</li><li>SQL</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <h3>No-code / Low-code / IA</h3>
+            <ul>
+              <li>n8n</li><li>Pinokio</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2>Mes projets</h2>
+        <div class="projects-grid">
+          <!-- même liste de projets -->
+          <div class="project-card">
+            <h3>Restaurant Fictif</h3>
+            <a href="https://github.com/kiki972/restaurant-martinique" target="_blank">Voir sur GitHub</a>
+          </div>
+          <div class="project-card">
+            <h3>Calculatrice Scientifique</h3>
+            <a href="https://github.com/kiki972/Calculatrice-Scientifique" target="_blank">Voir sur GitHub</a>
+          </div>
+          <div class="project-card">
+            <h3>Todolist</h3>
+            <a href="https://github.com/kiki972/Todo-List-Interactive" target="_blank">Voir sur GitHub</a>
+          </div>
+          <div class="project-card">
+            <h3>Caisse enregistreuse</h3>
+            <a href="https://github.com/kiki972/caisseenregistreuse" target="_blank">Voir sur GitHub</a>
+          </div>
+          <div class="project-card">
+            <h3>Application météo</h3>
+            <a href="https://github.com/kiki972/react-meteo-app" target="_blank">Voir sur GitHub</a>
+          </div>
+          <div class="project-card">
+            <h3>Page e-commerce</h3>
+            <a href="https://github.com/kiki972/Site-e-commerce" target="_blank">Voir sur GitHub</a>
+          </div>
+          <div class="project-card">
+            <h3>Todolist PHP MySQL</h3>
+            <a href="https://github.com/kiki972/Gestionnaire-de-t-ches--Todo-List-" target="_blank">Voir sur GitHub</a>
+          </div>
+          <div class="project-card">
+            <h3>Blog Minimaliste</h3>
+            <a href="https://github.com/kiki972/Blog-Minimaliste" target="_blank">Voir sur GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <form onsubmit="return sendMessage(event)">
+          <input type="text" id="name" placeholder="Votre nom" required>
+          <input type="email" id="email" placeholder="Votre email" required>
+          <textarea id="message" placeholder="Votre message" required></textarea>
+          <button type="submit">Envoyer</button>
+        </form>
+        <p id="form-response"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 MAUGÉE Killian</p>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/killian-maug%C3%A9e-80017a301/" target="_blank">LinkedIn</a>
+        <a href="https://github.com/kiki972" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
